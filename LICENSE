@@ -1,28 +1,35 @@
-BSD 3-Clause License
+**END USER LICENSE AGREEMENT (EULA)**
 
-Copyright (c) 2025, estetikagovno5-dev
+**Last Updated:** [16.09.2025]
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
+This End User License Agreement ("Agreement") is a legal agreement between you and the author ("Author") of the software product ("Software"). By installing, copying, or otherwise using the Software, you agree to be bound by the terms of this Agreement. If you do not agree to the terms of this Agreement, do not install or use the Software.
 
-1. Redistributions of source code must retain the above copyright notice, this
-   list of conditions and the following disclaimer.
+**1. GRANT OF LICENSE**
 
-2. Redistributions in binary form must reproduce the above copyright notice,
-   this list of conditions and the following disclaimer in the documentation
-   and/or other materials provided with the distribution.
+The Software is licensed, not sold. The Author grants you a revocable, non-exclusive, non-transferable, limited right to install and use one copy of the Software on a single device owned and controlled by you, for your personal, non-commercial purposes, strictly in accordance with the terms of this Agreement.
 
-3. Neither the name of the copyright holder nor the names of its
-   contributors may be used to endorse or promote products derived from
-   this software without specific prior written permission.
+**2. RESTRICTIONS**
 
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+You agree not to, and you will not permit others to:
+a) License, sell, rent, lease, assign, distribute, transmit, host, outsource, disclose, or otherwise commercially exploit the Software or make the Software available to any third party.
+b) Modify, make derivative works of, disassemble, decrypt, reverse compile, or reverse engineer any part of the Software.
+c) Remove, alter, or obscure any proprietary notice (including any notice of copyright or trademark) of the Author.
+d) Use the software for any purpose other than its intended function as a data retrieval utility for personal backup and analysis on a device you legally own and have explicit authorization to monitor.
+
+**3. INTELLECTUAL PROPERTY**
+
+The Software, including without limitation all copyrights, patents, trademarks, trade secrets, and other intellectual property rights are, and shall remain, the sole and exclusive property of the Author.
+
+**4. TERMINATION**
+
+This Agreement will terminate immediately, without prior notice from the Author, in the event that you fail to comply with any provision of this Agreement. Upon termination, you shall cease all use of the Software and destroy all copies of the Software in your possession.
+
+**5. DISCLAIMER OF WARRANTY**
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING, WITHOUT LIMITATION, ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+**6. LIMITATION OF LIABILITY**
+
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DAMAGES (INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF DATA, DAMAGE TO PROPERTY, OR BUSINESS INTERRUPTION) ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF THE AUTHOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+By installing or using this Software, you acknowledge that you have read this agreement, understand it, and agree to be bound by its terms and conditions.
